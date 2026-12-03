@@ -835,7 +835,7 @@
 //
 // SNAPSHOT_DATE — bumped by the unattended GitHub Actions job, which syncs ONLY
 // the tenant ID list from LaunchDarkly. Cheap and reliable; runs every day.
-const SNAPSHOT_DATE = '2026-12-02';
+const SNAPSHOT_DATE = '2026-12-03';
 
 // LAST_ENRICHED_DATE — bumped ONLY by the Snowflake enrichment job, which is the
 // sole source of names, industry, segment, hours and usage. It needs an
@@ -1214,7 +1214,6 @@ const NEXT_UP_TENANTS = [
   {"id":"64174884-5c1e-4877-ae8f-e82c96d0999f","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"646ce76f-b865-49ec-b2cd-9f132707c745","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"6935adbd-4a86-439e-8974-ce31a643d38d","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
-  {"id":"6a02d64c-d455-45dd-8d2b-a7006f91123c","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"6d1481cb-5bb4-4b64-9f19-04be2eba2cb6","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"6d4dfcd9-278a-4cd0-b6e0-378280689a93","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"6ea25af9-0914-4f01-9938-86b59600e35c","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
@@ -1260,7 +1259,6 @@ const NEXT_UP_TENANTS = [
   {"id":"b32affc4-acc4-4ac1-8218-a9bb2f2cb301","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"b38417a7-4ec0-41c8-b831-ee3c512796a3","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"b4ac6de0-9682-4779-b8ec-6360fb97fa94","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
-  {"id":"b6982ef9-576f-4e5c-ab89-17ee92012021","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"b895d99e-4723-4b9a-8491-1700d4bc9177","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"bad66497-b80e-4388-8589-0f3eecb3ffa6","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"bb1f345f-e293-4484-a5cc-45f81d0ddc03","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
@@ -5713,6 +5711,14 @@ const SNAPSHOT_TENANTS = [
   {"id":"e81583f2-1cd0-49e3-af63-baf1d6956199","name":null,"enabledDate":"2026-12-01","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"b18f55a3-cb99-49ac-bd6c-ab4f76457630","name":null,"enabledDate":"2026-12-01","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"e12a95df-17a9-4673-b214-2331e1266a56","name":null,"enabledDate":"2026-11-30","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"b8b3de41-0ab2-4eec-8fb6-274f7c5ceaa3","name":null,"enabledDate":"2026-12-03","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"6a02d64c-d455-45dd-8d2b-a7006f91123c","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"00d54422-327d-48dc-92cb-0b056663e4a8","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"d9aba59f-69d5-4360-bb18-c0e4c2513d65","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"b6982ef9-576f-4e5c-ab89-17ee92012021","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"214d9043-7be4-42bd-a8aa-1aff17c240ef","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"269a78e2-eb36-4607-837c-da84aff73a86","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"12bff2a1-b1b4-43d6-94cd-341d92ee0eb9","name":null,"enabledDate":"2026-12-02","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
 ];
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
