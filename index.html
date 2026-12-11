@@ -835,7 +835,7 @@
 //
 // SNAPSHOT_DATE — bumped by the unattended GitHub Actions job, which syncs ONLY
 // the tenant ID list from LaunchDarkly. Cheap and reliable; runs every day.
-const SNAPSHOT_DATE = '2026-12-09';
+const SNAPSHOT_DATE = '2026-12-11';
 
 // LAST_ENRICHED_DATE — bumped ONLY by the Snowflake enrichment job, which is the
 // sole source of names, industry, segment, hours and usage. It needs an
@@ -1068,6 +1068,7 @@ const NEXT_UP_TENANTS = [
   {"id":"db588c3e-e946-4904-9ace-fab66a367afe","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":"2026-11-13"},
   {"id":"fe3e9d3f-5660-4ee7-b57f-06c0a95327be","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":"2026-11-13"},
   {"id":"98561bdd-4cd2-4585-a6ee-e42502c75a13","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":"2026-11-14"},
+  {"id":"9d58ec17-cb03-4539-a745-0f1bb8d1d38e","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":"2026-12-10"},
   {"id":"1daecc9a-1dac-468d-95ca-857e0f6e135c","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"215aaabe-eeab-4c57-bc9e-c12c0cdd9387","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
   {"id":"25be1508-5e89-4be5-a37d-2a9ceec39ad4","name":null,"industry":null,"segment":null,"coreGoLiveDate":null,"doubleWriteEnabledDate":null},
@@ -4069,7 +4070,6 @@ const SNAPSHOT_TENANTS = [
   {"id":"9cfa6075-7c5d-4d2c-9064-3820a03090e2","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"9d05929a-4a4e-4282-9bdd-14b6d1e35a32","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"9d1af48f-e095-45c9-bfed-81f7e85d1f9b","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
-  {"id":"9d58ec17-cb03-4539-a745-0f1bb8d1d38e","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"9d7383ff-c93f-440c-8274-edb1ce6e2c6b","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"9d8b2bdf-fbdc-44a6-98f2-dcae0be99e9f","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"9d9a87fe-cb32-4a18-a382-9902b7560b8b","name":null,"enabledDate":null,"webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
@@ -5997,6 +5997,10 @@ const SNAPSHOT_TENANTS = [
   {"id":"ec879f39-1ffb-45bc-8306-3d8bfce3b501","name":null,"enabledDate":"2026-12-08","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"3bc377a4-bfe1-4261-b7ac-1ea2ce333a32","name":null,"enabledDate":"2026-12-08","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
   {"id":"dd5d273f-4698-4251-b643-023a779bfb6c","name":null,"enabledDate":"2026-12-08","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"3c0d4386-638a-4495-919d-dc4054df60f0","name":null,"enabledDate":"2026-12-11","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"5213bf20-3afc-494f-90e3-6ba03a513c65","name":null,"enabledDate":"2026-12-11","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"195bb468-61fd-469b-9ea5-dd75ba352892","name":null,"enabledDate":"2026-12-10","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
+  {"id":"2e1b630d-4e36-44c5-9038-a77487ec77cf","name":null,"enabledDate":"2026-12-10","webViews":0,"mobileEvents":0,"hours30d":0,"employees30d":0,"hoursOn20":0,"employeesOn20":0},
 ];
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
